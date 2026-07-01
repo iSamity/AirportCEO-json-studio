@@ -6,7 +6,7 @@ A simple browser app to **create** and **validate** airline JSON files. Hosted o
 
 After enabling GitHub Pages (see below), the site will be at:
 
-`https://<your-username>.github.io/Airplane-json-studio/`
+`https://<your-username>.github.io/AirportCEO-json-studio/`
 
 ## Local development
 
@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Open the URL shown in the terminal (usually `http://localhost:5173/Airplane-json-studio/`).
+Open the URL shown in the terminal (usually `http://localhost:5173/AirportCEO-json-studio/`).
 
 Build for production:
 
@@ -31,7 +31,7 @@ npm run preview
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 4. Push to the `main` branch — the workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and deploys automatically.
 
-If your repo name is not `Airplane-json-studio`, update `base` in [`vite.config.ts`](vite.config.ts) to match.
+The `base` path in [`vite.config.ts`](vite.config.ts) must match your GitHub repo name (`AirportCEO-json-studio`).
 
 ## Editing validation rules
 
