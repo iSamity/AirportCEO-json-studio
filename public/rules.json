@@ -1,0 +1,30 @@
+{
+  "documentRules": [
+    {
+      "id": "jsonSyntax",
+      "description": "Content must be valid JSON"
+    },
+    {
+      "id": "rootObject",
+      "description": "The root value must be a JSON object (not an array or string)"
+    }
+  ],
+  "fields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "input": "text",
+      "required": true,
+      "checks": ["string", "nonEmpty"],
+      "description": "Full airline name, e.g. My Airline (Historic Liveries, Red Background)"
+    },
+    {
+      "key": "shortName",
+      "label": "Short name",
+      "input": "text",
+      "required": true,
+      "checks": ["string", "nonEmpty"],
+      "description": "Used sometimes for shortened names"
+    }
+  ]
+}
